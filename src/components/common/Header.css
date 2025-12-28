@@ -1,0 +1,136 @@
+/* Header Specific Styles */
+.header-amazon {
+  background: linear-gradient(to bottom, #131921 0%, #232f3e 100%);
+  min-height: 60px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-logo {
+  background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+  padding: 2px 8px;
+  border-radius: 2px;
+  color: #111;
+  font-weight: bold;
+}
+
+.header-search-container {
+  flex: 1;
+  max-width: 900px;
+  margin: 0 20px;
+}
+
+.header-search-categories {
+  background: #f3f3f3;
+  border-right: 1px solid #ddd;
+  color: #555;
+  border-radius: 4px 0 0 4px;
+}
+
+.header-search-input {
+  border: none;
+  box-shadow: 0 0 0 2px #f90, 0 1px 2px rgba(15,17,17,.15) inset;
+}
+
+.header-search-input:focus {
+  box-shadow: 0 0 0 3px #f90;
+}
+
+.header-search-button {
+  background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+  border: 1px solid #a88734;
+  border-radius: 0 4px 4px 0;
+}
+
+.header-search-button:hover {
+  background: linear-gradient(to bottom, #f5d78e, #eeb933);
+}
+
+.header-cart-icon {
+  position: relative;
+  color: white;
+}
+
+.header-cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #f08804;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-nav-link {
+  padding: 8px 9px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+}
+
+.header-nav-link:hover {
+  border: 1px solid white;
+}
+
+.header-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 280px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+  animation: slideDown 0.2s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header-mobile-menu {
+  background: white;
+  border-top: 1px solid #ddd;
+  animation: slideInUp 0.3s ease-out;
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Header */
+@media (max-width: 768px) {
+  .header-search-container {
+    order: 3;
+    width: 100%;
+    margin: 10px 0;
+  }
+  
+  .header-nav-main {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) {
+  .header-mobile-toggle {
+    display: none;
+  }
+}
